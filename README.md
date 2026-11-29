@@ -7,29 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `November 28, 2026 at 02:25:25`  
-> 🆔 **Cat ID:** `3Pem6K30P`  
-> 📐 **Image Dimensions:** `1250x1387px`
+> ✨ **Updated:** `November 29, 2026 at 00:58:42`  
+> 🆔 **Cat ID:** `4G_bcp35K`  
+> 📐 **Image Dimensions:** `960x929px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/3Pem6K30P.jpg" alt="Persian Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/4G_bcp35K.jpg" alt="Ragamuffin Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Persian**
-> *Also known as: Shirazi Cat, Persian Longhair*
-
-**📍 Origin:** Iran (Persia)  
-**⏳ Life Span:** 12-17 years  
-**🧬 Temperament:** Affectionate, Loyal, Sedate, Quiet, Sweet, Gentle, Calm  
+### 🏷️ **Ragamuffin**
+**📍 Origin:** United States  
+**⏳ Life Span:** 12-16 years  
+**🧬 Temperament:** Affectionate, Friendly, Gentle, Calm, Sweet, Patient  
 
 ### 📖 Description
-> Medium to large, cobby cat with distinctive flat face, long luxurious coat, and calm demeanor. One of the oldest and most popular breeds.
+> Large, cuddly cat with plush coat and sweet expression. Related to Ragdoll but with more coat colors and patterns allowed.
 
 ---
 
@@ -88,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `November 28, 2026`
+- 🔄 **Last Update:** `November 29, 2026`
 
 ---
 
@@ -127,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-11-28 02:25:25 UTC | Image ID: 3Pem6K30P -->
+<!-- Generated automatically on 2026-11-29 00:58:42 UTC | Image ID: 4G_bcp35K -->
