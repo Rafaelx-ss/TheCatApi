@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `November 30, 2026 at 01:44:49`  
-> 🆔 **Cat ID:** `5Kx7zbLN0`  
-> 📐 **Image Dimensions:** `1280x960px`
+> ✨ **Updated:** `December 1, 2026 at 09:09:32`  
+> 🆔 **Cat ID:** `ayEJiATFy`  
+> 📐 **Image Dimensions:** `2048x1531px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/5Kx7zbLN0.jpg" alt="Turkish Van Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/ayEJiATFy.jpg" alt="Somali Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Turkish Van**
-**📍 Origin:** Turkey  
-**⏳ Life Span:** 12-17 years  
-**🧬 Temperament:** Agile, Intelligent, Loyal, Playful, Energetic, Active, Affectionate  
+### 🏷️ **Somali**
+> *Also known as: Long-Haired Abyssinian, Fox Cat*
+
+**📍 Origin:** United States  
+**⏳ Life Span:** 11-16 years  
+**🧬 Temperament:** Mischievous, Tenacious, Intelligent, Affectionate, Gentle, Interactive, Loyal, Active  
 
 ### 📖 Description
-> Large, muscular cat with distinctive Van pattern (colored head and tail, white body). Famous for loving water.
+> Medium-sized, elegant cat with long ticked coat and bushy tail. Longhaired version of the Abyssinian.
 
 ---
 
@@ -86,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `November 30, 2026`
+- 🔄 **Last Update:** `December 1, 2026`
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-11-30 01:44:49 UTC | Image ID: 5Kx7zbLN0 -->
+<!-- Generated automatically on 2026-12-01 09:09:32 UTC | Image ID: ayEJiATFy -->
