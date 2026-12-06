@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 5, 2026 at 02:10:29`  
-> 🆔 **Cat ID:** `LX9uvE3dl`  
-> 📐 **Image Dimensions:** `1919x1919px`
+> ✨ **Updated:** `December 6, 2026 at 01:23:15`  
+> 🆔 **Cat ID:** `cPDuEX5tZ`  
+> 📐 **Image Dimensions:** `1280x853px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/LX9uvE3dl.jpg" alt="Cheetoh Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/cPDuEX5tZ.jpg" alt="Chausie Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Cheetoh**
-**📍 Origin:** United States  
+### 🏷️ **Chausie**
+**📍 Origin:** Egypt/United States  
 **⏳ Life Span:** 12-14 years  
-**🧬 Temperament:** Affectionate, Gentle, Intelligent, Social, Friendly, Playful  
+**🧬 Temperament:** Affectionate, Intelligent, Playful, Social, Active, Athletic, Loyal  
 
 ### 📖 Description
-> Large spotted cat combining Bengal and Ocicat heritage. Athletic build with wild appearance but gentle domestic personality.
+> Large, athletic hybrid cat with a wild appearance derived from jungle cat ancestry. Long-legged and muscular with tufted ears.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 5, 2026`
+- 🔄 **Last Update:** `December 6, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-05 02:10:29 UTC | Image ID: LX9uvE3dl -->
+<!-- Generated automatically on 2026-12-06 01:23:15 UTC | Image ID: cPDuEX5tZ -->
