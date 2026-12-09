@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 8, 2026 at 06:36:34`  
-> 🆔 **Cat ID:** `KLpZzAE_a`  
-> 📐 **Image Dimensions:** `2453x1630px`
+> ✨ **Updated:** `December 9, 2026 at 04:28:33`  
+> 🆔 **Cat ID:** `dN6eoeLjY`  
+> 📐 **Image Dimensions:** `3648x2736px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/KLpZzAE_a.jpg" alt="Chausie Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/dN6eoeLjY.jpg" alt="Bengal Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Chausie**
-**📍 Origin:** Egypt/United States  
-**⏳ Life Span:** 12-14 years  
-**🧬 Temperament:** Affectionate, Intelligent, Playful, Social, Active, Athletic, Loyal  
+### 🏷️ **Bengal**
+> *Also known as: Leopardette*
+
+**📍 Origin:** United States  
+**⏳ Life Span:** 12-16 years  
+**🧬 Temperament:** Alert, Agile, Energetic, Demanding, Intelligent, Curious, Playful  
 
 ### 📖 Description
-> Large, athletic hybrid cat with a wild appearance derived from jungle cat ancestry. Long-legged and muscular with tufted ears.
+> Medium to large, muscular cat with a distinctive wild appearance featuring spotted or marbled coat patterns. Highly athletic and intelligent with an exotic look.
 
 ---
 
@@ -86,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 8, 2026`
+- 🔄 **Last Update:** `December 9, 2026`
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-08 06:36:34 UTC | Image ID: KLpZzAE_a -->
+<!-- Generated automatically on 2026-12-09 04:28:33 UTC | Image ID: dN6eoeLjY -->
