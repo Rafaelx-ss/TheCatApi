@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 11, 2026 at 09:56:20`  
-> 🆔 **Cat ID:** `b4paC3RGM`  
-> 📐 **Image Dimensions:** `2017x1344px`
+> ✨ **Updated:** `December 12, 2026 at 10:22:08`  
+> 🆔 **Cat ID:** `B2YB13Ydq`  
+> 📐 **Image Dimensions:** `3447x2290px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/b4paC3RGM.jpg" alt="Pixie-bob Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/B2YB13Ydq.jpg" alt="Selkirk Rex Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Pixie-bob**
+### 🏷️ **Selkirk Rex**
 **📍 Origin:** United States  
-**⏳ Life Span:** 13-16 years  
-**🧬 Temperament:** Affectionate, Social, Intelligent, Loyal, Devoted, Active  
+**⏳ Life Span:** 14-15 years  
+**🧬 Temperament:** Active, Affectionate, Dependent, Gentle, Patient, Playful, Quiet, Social  
 
 ### 📖 Description
-> Medium to large, muscular cat with bobbed tail and wild appearance. Resembles North American bobcat.
+> Medium to large cat with plush, curly coat resembling a teddy bear. More stocky build than other Rex breeds.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 11, 2026`
+- 🔄 **Last Update:** `December 12, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-11 09:56:20 UTC | Image ID: b4paC3RGM -->
+<!-- Generated automatically on 2026-12-12 10:22:08 UTC | Image ID: B2YB13Ydq -->
