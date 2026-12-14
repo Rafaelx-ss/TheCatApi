@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 13, 2026 at 08:19:46`  
-> 🆔 **Cat ID:** `UFao82MoD`  
-> 📐 **Image Dimensions:** `1600x1200px`
+> ✨ **Updated:** `December 14, 2026 at 08:50:27`  
+> 🆔 **Cat ID:** `ZSV_8HqoS`  
+> 📐 **Image Dimensions:** `770x493px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/UFao82MoD.jpg" alt="Pixie-bob Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/ZSV_8HqoS.jpg" alt="Chartreux Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Pixie-bob**
-**📍 Origin:** United States  
-**⏳ Life Span:** 13-16 years  
-**🧬 Temperament:** Affectionate, Social, Intelligent, Loyal, Devoted, Active  
+### 🏷️ **Chartreux**
+**📍 Origin:** France  
+**⏳ Life Span:** 12-15 years  
+**🧬 Temperament:** Affectionate, Loyal, Intelligent, Social, Lively, Playful, Calm, Observant  
 
 ### 📖 Description
-> Medium to large, muscular cat with bobbed tail and wild appearance. Resembles North American bobcat.
+> Medium to large, muscular cat with distinctive blue-gray woolly coat and copper or orange eyes. Known for its quiet, observant nature and sweet smile.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 13, 2026`
+- 🔄 **Last Update:** `December 14, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-13 08:19:46 UTC | Image ID: UFao82MoD -->
+<!-- Generated automatically on 2026-12-14 08:50:27 UTC | Image ID: ZSV_8HqoS -->
