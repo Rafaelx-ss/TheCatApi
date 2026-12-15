@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 14, 2026 at 08:50:27`  
-> 🆔 **Cat ID:** `ZSV_8HqoS`  
-> 📐 **Image Dimensions:** `770x493px`
+> ✨ **Updated:** `December 15, 2026 at 14:52:22`  
+> 🆔 **Cat ID:** `Z0X1tZQIt`  
+> 📐 **Image Dimensions:** `1138x1196px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/ZSV_8HqoS.jpg" alt="Chartreux Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/Z0X1tZQIt.jpg" alt="Selkirk Rex Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Chartreux**
-**📍 Origin:** France  
-**⏳ Life Span:** 12-15 years  
-**🧬 Temperament:** Affectionate, Loyal, Intelligent, Social, Lively, Playful, Calm, Observant  
+### 🏷️ **Selkirk Rex**
+**📍 Origin:** United States  
+**⏳ Life Span:** 14-15 years  
+**🧬 Temperament:** Active, Affectionate, Dependent, Gentle, Patient, Playful, Quiet, Social  
 
 ### 📖 Description
-> Medium to large, muscular cat with distinctive blue-gray woolly coat and copper or orange eyes. Known for its quiet, observant nature and sweet smile.
+> Medium to large cat with plush, curly coat resembling a teddy bear. More stocky build than other Rex breeds.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 14, 2026`
+- 🔄 **Last Update:** `December 15, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-14 08:50:27 UTC | Image ID: ZSV_8HqoS -->
+<!-- Generated automatically on 2026-12-15 14:52:22 UTC | Image ID: Z0X1tZQIt -->
