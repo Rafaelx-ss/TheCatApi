@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 15, 2026 at 14:52:22`  
-> 🆔 **Cat ID:** `Z0X1tZQIt`  
-> 📐 **Image Dimensions:** `1138x1196px`
+> ✨ **Updated:** `December 16, 2026 at 09:02:50`  
+> 🆔 **Cat ID:** `G0JPLrMFg`  
+> 📐 **Image Dimensions:** `1024x768px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/Z0X1tZQIt.jpg" alt="Selkirk Rex Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/G0JPLrMFg.jpg" alt="Munchkin Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Selkirk Rex**
+### 🏷️ **Munchkin**
+> *Also known as: Sausage Cat*
+
 **📍 Origin:** United States  
-**⏳ Life Span:** 14-15 years  
-**🧬 Temperament:** Active, Affectionate, Dependent, Gentle, Patient, Playful, Quiet, Social  
+**⏳ Life Span:** 12-15 years  
+**🧬 Temperament:** Agile, Easy Going, Intelligent, Playful, Affectionate, Outgoing  
 
 ### 📖 Description
-> Medium to large cat with plush, curly coat resembling a teddy bear. More stocky build than other Rex breeds.
+> Small to medium cat with distinctive very short legs and long body. Normal-sized cat with achondroplastic legs.
 
 ---
 
@@ -86,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 15, 2026`
+- 🔄 **Last Update:** `December 16, 2026`
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-15 14:52:22 UTC | Image ID: Z0X1tZQIt -->
+<!-- Generated automatically on 2026-12-16 09:02:50 UTC | Image ID: G0JPLrMFg -->
