@@ -7,29 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 17, 2026 at 01:14:05`  
-> 🆔 **Cat ID:** `bz15V3Kvg`  
-> 📐 **Image Dimensions:** `1440x1080px`
+> ✨ **Updated:** `December 17, 2026 at 23:17:19`  
+> 🆔 **Cat ID:** `s_SbQ3Xju`  
+> 📐 **Image Dimensions:** `1114x900px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/bz15V3Kvg.jpg" alt="Bengal Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/s_SbQ3Xju.jpg" alt="Exotic Shorthair Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Bengal**
-> *Also known as: Leopardette*
-
+### 🏷️ **Exotic Shorthair**
 **📍 Origin:** United States  
-**⏳ Life Span:** 12-16 years  
-**🧬 Temperament:** Alert, Agile, Energetic, Demanding, Intelligent, Curious, Playful  
+**⏳ Life Span:** 12-15 years  
+**🧬 Temperament:** Affectionate, Sweet, Loyal, Quiet, Peaceful, Gentle, Calm  
 
 ### 📖 Description
-> Medium to large, muscular cat with a distinctive wild appearance featuring spotted or marbled coat patterns. Highly athletic and intelligent with an exotic look.
+> Medium to large, cobby cat with Persian features but short, plush coat. Known as the 'lazy man's Persian' for easier grooming needs.
 
 ---
 
@@ -127,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-17 01:14:05 UTC | Image ID: bz15V3Kvg -->
+<!-- Generated automatically on 2026-12-17 23:17:19 UTC | Image ID: s_SbQ3Xju -->
