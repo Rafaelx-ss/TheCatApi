@@ -7,29 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 16, 2026 at 09:02:50`  
-> 🆔 **Cat ID:** `G0JPLrMFg`  
-> 📐 **Image Dimensions:** `1024x768px`
+> ✨ **Updated:** `December 17, 2026 at 01:14:05`  
+> 🆔 **Cat ID:** `bz15V3Kvg`  
+> 📐 **Image Dimensions:** `1440x1080px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/G0JPLrMFg.jpg" alt="Munchkin Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/bz15V3Kvg.jpg" alt="Bengal Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Munchkin**
-> *Also known as: Sausage Cat*
+### 🏷️ **Bengal**
+> *Also known as: Leopardette*
 
 **📍 Origin:** United States  
-**⏳ Life Span:** 12-15 years  
-**🧬 Temperament:** Agile, Easy Going, Intelligent, Playful, Affectionate, Outgoing  
+**⏳ Life Span:** 12-16 years  
+**🧬 Temperament:** Alert, Agile, Energetic, Demanding, Intelligent, Curious, Playful  
 
 ### 📖 Description
-> Small to medium cat with distinctive very short legs and long body. Normal-sized cat with achondroplastic legs.
+> Medium to large, muscular cat with a distinctive wild appearance featuring spotted or marbled coat patterns. Highly athletic and intelligent with an exotic look.
 
 ---
 
@@ -88,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 16, 2026`
+- 🔄 **Last Update:** `December 17, 2026`
 
 ---
 
@@ -127,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-16 09:02:50 UTC | Image ID: G0JPLrMFg -->
+<!-- Generated automatically on 2026-12-17 01:14:05 UTC | Image ID: bz15V3Kvg -->
