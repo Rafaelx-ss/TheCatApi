@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 17, 2026 at 23:17:19`  
-> 🆔 **Cat ID:** `s_SbQ3Xju`  
-> 📐 **Image Dimensions:** `1114x900px`
+> ✨ **Updated:** `December 18, 2026 at 23:16:08`  
+> 🆔 **Cat ID:** `BTiGuPOqW`  
+> 📐 **Image Dimensions:** `3264x2448px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/s_SbQ3Xju.jpg" alt="Exotic Shorthair Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/BTiGuPOqW.jpg" alt="Javanese Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Exotic Shorthair**
+### 🏷️ **Javanese**
 **📍 Origin:** United States  
-**⏳ Life Span:** 12-15 years  
-**🧬 Temperament:** Affectionate, Sweet, Loyal, Quiet, Peaceful, Gentle, Calm  
+**⏳ Life Span:** 10-15 years  
+**🧬 Temperament:** Active, Devoted, Intelligent, Playful, Affectionate  
 
 ### 📖 Description
-> Medium to large, cobby cat with Persian features but short, plush coat. Known as the 'lazy man's Persian' for easier grooming needs.
+> Medium-sized, elegant longhaired cat with Siamese body type. Comes in colorpoint patterns not found in Balinese.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 17, 2026`
+- 🔄 **Last Update:** `December 18, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-17 23:17:19 UTC | Image ID: s_SbQ3Xju -->
+<!-- Generated automatically on 2026-12-18 23:16:08 UTC | Image ID: BTiGuPOqW -->
