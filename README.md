@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 18, 2026 at 23:16:08`  
-> 🆔 **Cat ID:** `BTiGuPOqW`  
-> 📐 **Image Dimensions:** `3264x2448px`
+> ✨ **Updated:** `December 19, 2026 at 22:41:54`  
+> 🆔 **Cat ID:** `BB18hZT2z`  
+> 📐 **Image Dimensions:** `2909x2126px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/BTiGuPOqW.jpg" alt="Javanese Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/BB18hZT2z.jpg" alt="Snowshoe Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Javanese**
+### 🏷️ **Snowshoe**
+> *Also known as: Silver Laces*
+
 **📍 Origin:** United States  
-**⏳ Life Span:** 10-15 years  
-**🧬 Temperament:** Active, Devoted, Intelligent, Playful, Affectionate  
+**⏳ Life Span:** 14-19 years  
+**🧬 Temperament:** Affectionate, Social, Intelligent, Sweet-tempered, Active, Vocal  
 
 ### 📖 Description
-> Medium-sized, elegant longhaired cat with Siamese body type. Comes in colorpoint patterns not found in Balinese.
+> Medium-sized pointed cat with distinctive white feet, blue eyes, and inverted V marking on face.
 
 ---
 
@@ -86,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 18, 2026`
+- 🔄 **Last Update:** `December 19, 2026`
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-18 23:16:08 UTC | Image ID: BTiGuPOqW -->
+<!-- Generated automatically on 2026-12-19 22:41:54 UTC | Image ID: BB18hZT2z -->
