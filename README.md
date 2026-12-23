@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 23, 2026 at 00:05:49`  
-> 🆔 **Cat ID:** `ZZmFRKWZZ`  
-> 📐 **Image Dimensions:** `1980x1355px`
+> ✨ **Updated:** `December 23, 2026 at 23:54:57`  
+> 🆔 **Cat ID:** `sPMOo3Jn2`  
+> 📐 **Image Dimensions:** `880x1100px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/ZZmFRKWZZ.jpg" alt="American Curl Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/sPMOo3Jn2.jpg" alt="Bengal Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **American Curl**
+### 🏷️ **Bengal**
+> *Also known as: Leopardette*
+
 **📍 Origin:** United States  
 **⏳ Life Span:** 12-16 years  
-**🧬 Temperament:** Affectionate, Curious, Intelligent, Interactive, Lively, Playful, Social  
+**🧬 Temperament:** Alert, Agile, Energetic, Demanding, Intelligent, Curious, Playful  
 
 ### 📖 Description
-> Medium-sized cat with distinctive backward-curling ears, elegant body, and silky coat. Known for its kitten-like personality that persists into adulthood.
+> Medium to large, muscular cat with a distinctive wild appearance featuring spotted or marbled coat patterns. Highly athletic and intelligent with an exotic look.
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-23 00:05:49 UTC | Image ID: ZZmFRKWZZ -->
+<!-- Generated automatically on 2026-12-23 23:54:57 UTC | Image ID: sPMOo3Jn2 -->
