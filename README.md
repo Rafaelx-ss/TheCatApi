@@ -7,29 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 24, 2026 at 23:51:37`  
-> 🆔 **Cat ID:** `-R_ccKPYo`  
-> 📐 **Image Dimensions:** `1000x747px`
+> ✨ **Updated:** `December 25, 2026 at 23:39:05`  
+> 🆔 **Cat ID:** `h0A4PuWV0`  
+> 📐 **Image Dimensions:** `750x750px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/-R_ccKPYo.jpg" alt="Persian Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/h0A4PuWV0.jpg" alt="Savannah Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Persian**
-> *Also known as: Shirazi Cat, Persian Longhair*
-
-**📍 Origin:** Iran (Persia)  
-**⏳ Life Span:** 12-17 years  
-**🧬 Temperament:** Affectionate, Loyal, Sedate, Quiet, Sweet, Gentle, Calm  
+### 🏷️ **Savannah**
+**📍 Origin:** United States  
+**⏳ Life Span:** 12-20 years  
+**🧬 Temperament:** Curious, Social, Intelligent, Loyal, Outgoing, Adventurous, Affectionate, Active  
 
 ### 📖 Description
-> Medium to large, cobby cat with distinctive flat face, long luxurious coat, and calm demeanor. One of the oldest and most popular breeds.
+> Large to very large tall spotted cat, a hybrid between domestic cat and African serval. Wild appearance with domestic temperament.
 
 ---
 
@@ -88,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 24, 2026`
+- 🔄 **Last Update:** `December 25, 2026`
 
 ---
 
@@ -127,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-24 23:51:37 UTC | Image ID: -R_ccKPYo -->
+<!-- Generated automatically on 2026-12-25 23:39:05 UTC | Image ID: h0A4PuWV0 -->
