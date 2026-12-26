@@ -7,27 +7,27 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 25, 2026 at 23:39:05`  
-> 🆔 **Cat ID:** `h0A4PuWV0`  
-> 📐 **Image Dimensions:** `750x750px`
+> ✨ **Updated:** `December 26, 2026 at 23:17:26`  
+> 🆔 **Cat ID:** `DsrXa-v2g`  
+> 📐 **Image Dimensions:** `1280x1010px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/h0A4PuWV0.jpg" alt="Savannah Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/DsrXa-v2g.jpg" alt="Javanese Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Savannah**
+### 🏷️ **Javanese**
 **📍 Origin:** United States  
-**⏳ Life Span:** 12-20 years  
-**🧬 Temperament:** Curious, Social, Intelligent, Loyal, Outgoing, Adventurous, Affectionate, Active  
+**⏳ Life Span:** 10-15 years  
+**🧬 Temperament:** Active, Devoted, Intelligent, Playful, Affectionate  
 
 ### 📖 Description
-> Large to very large tall spotted cat, a hybrid between domestic cat and African serval. Wild appearance with domestic temperament.
+> Medium-sized, elegant longhaired cat with Siamese body type. Comes in colorpoint patterns not found in Balinese.
 
 ---
 
@@ -86,7 +86,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 25, 2026`
+- 🔄 **Last Update:** `December 26, 2026`
 
 ---
 
@@ -125,4 +125,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-25 23:39:05 UTC | Image ID: h0A4PuWV0 -->
+<!-- Generated automatically on 2026-12-26 23:17:26 UTC | Image ID: DsrXa-v2g -->
