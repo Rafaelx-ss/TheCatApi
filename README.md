@@ -7,27 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 26, 2026 at 23:17:26`  
-> 🆔 **Cat ID:** `DsrXa-v2g`  
-> 📐 **Image Dimensions:** `1280x1010px`
+> ✨ **Updated:** `December 27, 2026 at 23:25:20`  
+> 🆔 **Cat ID:** `kg7nc0poR`  
+> 📐 **Image Dimensions:** `3264x2448px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/DsrXa-v2g.jpg" alt="Javanese Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/kg7nc0poR.jpg" alt="Himalayan Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Javanese**
+### 🏷️ **Himalayan**
+> *Also known as: Colourpoint Persian, Himmy*
+
 **📍 Origin:** United States  
-**⏳ Life Span:** 10-15 years  
-**🧬 Temperament:** Active, Devoted, Intelligent, Playful, Affectionate  
+**⏳ Life Span:** 9-15 years  
+**🧬 Temperament:** Dependent, Gentle, Intelligent, Quiet, Social, Sweet, Calm  
 
 ### 📖 Description
-> Medium-sized, elegant longhaired cat with Siamese body type. Comes in colorpoint patterns not found in Balinese.
+> Medium to large, cobby cat with Persian body type and Siamese colorpoint pattern. Long luxurious coat and blue eyes.
 
 ---
 
@@ -86,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 26, 2026`
+- 🔄 **Last Update:** `December 27, 2026`
 
 ---
 
@@ -125,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-26 23:17:26 UTC | Image ID: DsrXa-v2g -->
+<!-- Generated automatically on 2026-12-27 23:25:20 UTC | Image ID: kg7nc0poR -->
