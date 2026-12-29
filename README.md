@@ -7,29 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `December 27, 2026 at 23:25:20`  
-> 🆔 **Cat ID:** `kg7nc0poR`  
-> 📐 **Image Dimensions:** `3264x2448px`
+> ✨ **Updated:** `December 29, 2026 at 02:43:10`  
+> 🆔 **Cat ID:** `njK25knLH`  
+> 📐 **Image Dimensions:** `1024x823px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/kg7nc0poR.jpg" alt="Himalayan Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/njK25knLH.jpg" alt="Havana Brown Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Himalayan**
-> *Also known as: Colourpoint Persian, Himmy*
+### 🏷️ **Havana Brown**
+> *Also known as: Havana*
 
-**📍 Origin:** United States  
-**⏳ Life Span:** 9-15 years  
-**🧬 Temperament:** Dependent, Gentle, Intelligent, Quiet, Social, Sweet, Calm  
+**📍 Origin:** United Kingdom  
+**⏳ Life Span:** 12-15 years  
+**🧬 Temperament:** Affectionate, Curious, Demanding, Friendly, Intelligent, Playful  
 
 ### 📖 Description
-> Medium to large, cobby cat with Persian body type and Siamese colorpoint pattern. Long luxurious coat and blue eyes.
+> Medium-sized, elegant chocolate-brown cat with distinctive corn-cob shaped muzzle and green eyes. Known for its rich mahogany coat.
 
 ---
 
@@ -88,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `December 27, 2026`
+- 🔄 **Last Update:** `December 29, 2026`
 
 ---
 
@@ -127,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2026-12-27 23:25:20 UTC | Image ID: kg7nc0poR -->
+<!-- Generated automatically on 2026-12-29 02:43:10 UTC | Image ID: njK25knLH -->
