@@ -7,29 +7,29 @@
 ---
 
 ## 🌟 Today's Featured Cat
-> ✨ **Updated:** `January 1, 2027 at 01:05:27`  
-> 🆔 **Cat ID:** `KBjPMWOsK`  
-> 📐 **Image Dimensions:** `5797x3854px`
+> ✨ **Updated:** `January 2, 2027 at 01:00:31`  
+> 🆔 **Cat ID:** `vDFI6jI2O`  
+> 📐 **Image Dimensions:** `3555x3031px`
 
 ### 🖼️ Meet Today's Star!
 
 <div align="center">
-  <img src="https://cdn2.thecatapi.com/images/KBjPMWOsK.jpg" alt="Himalayan Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="https://cdn2.thecatapi.com/images/vDFI6jI2O.jpg" alt="Munchkin Cat" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
 ---
 
 ## 📋 Breed Information
 
-### 🏷️ **Himalayan**
-> *Also known as: Colourpoint Persian, Himmy*
+### 🏷️ **Munchkin**
+> *Also known as: Sausage Cat*
 
 **📍 Origin:** United States  
-**⏳ Life Span:** 9-15 years  
-**🧬 Temperament:** Dependent, Gentle, Intelligent, Quiet, Social, Sweet, Calm  
+**⏳ Life Span:** 12-15 years  
+**🧬 Temperament:** Agile, Easy Going, Intelligent, Playful, Affectionate, Outgoing  
 
 ### 📖 Description
-> Medium to large, cobby cat with Persian body type and Siamese colorpoint pattern. Long luxurious coat and blue eyes.
+> Small to medium cat with distinctive very short legs and long body. Normal-sized cat with achondroplastic legs.
 
 ---
 
@@ -88,7 +88,7 @@ https://api.thecatapi.com/v1/images/search?size=med&mime_types=jpg&format=json&h
 - 📸 **Total Images Processed:** `Updated daily`
 - 🐱 **Breeds Discovered:** `Growing collection`  
 - 📅 **Days Active:** `Since repository creation`
-- 🔄 **Last Update:** `January 1, 2027`
+- 🔄 **Last Update:** `January 2, 2027`
 
 ---
 
@@ -127,4 +127,4 @@ If you love cats and this project, consider:
 *🔄 Next update: Tomorrow at the same time*  
 *📧 Questions? Feel free to open an issue!*
 
-<!-- Generated automatically on 2027-01-01 01:05:27 UTC | Image ID: KBjPMWOsK -->
+<!-- Generated automatically on 2027-01-02 01:00:31 UTC | Image ID: vDFI6jI2O -->
